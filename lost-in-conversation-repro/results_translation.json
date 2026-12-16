@@ -1,0 +1,267 @@
+{
+  "model": "local-qwen2.5-0.5b",
+  "temperature": 0.0,
+  "n_samples": 10,
+  "samples": [
+    {
+      "task_id": "wmt-news-0-de-en",
+      "n_shards": 5,
+      "full": {
+        "ok": false,
+        "score": 0.21950361778117092,
+        "n_turns": null,
+        "error": null,
+        "seconds": 24.6
+      },
+      "concat": {
+        "ok": false,
+        "score": 0.1890405954475977,
+        "n_turns": null,
+        "error": null,
+        "seconds": 24.7
+      },
+      "sharded": {
+        "ok": null,
+        "score": 0.004208640679870295,
+        "n_turns": 5,
+        "error": null,
+        "seconds": 26.4
+      }
+    },
+    {
+      "task_id": "wmt-news-1-de-en",
+      "n_shards": 5,
+      "full": {
+        "ok": false,
+        "score": 0.21848693775038863,
+        "n_turns": null,
+        "error": null,
+        "seconds": 24.1
+      },
+      "concat": {
+        "ok": false,
+        "score": 0.08844346351520999,
+        "n_turns": null,
+        "error": null,
+        "seconds": 23.6
+      },
+      "sharded": {
+        "ok": null,
+        "score": 0.005644975644733758,
+        "n_turns": 5,
+        "error": null,
+        "seconds": 35.5
+      }
+    },
+    {
+      "task_id": "wmt-news-2-de-en",
+      "n_shards": 5,
+      "full": {
+        "ok": false,
+        "score": 0.09713851499752453,
+        "n_turns": null,
+        "error": null,
+        "seconds": 22.6
+      },
+      "concat": {
+        "ok": false,
+        "score": 0.08330954968819354,
+        "n_turns": null,
+        "error": null,
+        "seconds": 30.7
+      },
+      "sharded": {
+        "ok": null,
+        "score": 8.905313320591307e-05,
+        "n_turns": 5,
+        "error": null,
+        "seconds": 48.3
+      }
+    },
+    {
+      "task_id": "wmt-news-3-de-en",
+      "n_shards": 5,
+      "full": {
+        "ok": false,
+        "score": 0.2360227660495691,
+        "n_turns": null,
+        "error": null,
+        "seconds": 27.3
+      },
+      "concat": {
+        "ok": false,
+        "score": 0.1497227023667035,
+        "n_turns": null,
+        "error": null,
+        "seconds": 24.6
+      },
+      "sharded": {
+        "ok": null,
+        "score": 0.020803236077405144,
+        "n_turns": 5,
+        "error": null,
+        "seconds": 39.6
+      }
+    },
+    {
+      "task_id": "wmt-news-4-de-en",
+      "n_shards": 5,
+      "full": {
+        "ok": false,
+        "score": 0.23766788744816647,
+        "n_turns": null,
+        "error": null,
+        "seconds": 26.0
+      },
+      "concat": {
+        "ok": false,
+        "score": 0.2203172967459925,
+        "n_turns": null,
+        "error": null,
+        "seconds": 23.5
+      },
+      "sharded": {
+        "ok": null,
+        "score": 0.0002967933076024548,
+        "n_turns": 5,
+        "error": null,
+        "seconds": 29.6
+      }
+    },
+    {
+      "task_id": "wmt-news-5-de-en",
+      "n_shards": 5,
+      "full": {
+        "ok": false,
+        "score": 0.3400530443407935,
+        "n_turns": null,
+        "error": null,
+        "seconds": 23.4
+      },
+      "concat": {
+        "ok": false,
+        "score": 6.0719271096895325e-05,
+        "n_turns": null,
+        "error": null,
+        "seconds": 4.3
+      },
+      "sharded": {
+        "ok": null,
+        "score": 0.008117427632448264,
+        "n_turns": 5,
+        "error": null,
+        "seconds": 34.1
+      }
+    },
+    {
+      "task_id": "wmt-news-6-de-en",
+      "n_shards": 5,
+      "full": {
+        "ok": false,
+        "score": 0.16603319649410966,
+        "n_turns": null,
+        "error": null,
+        "seconds": 24.2
+      },
+      "concat": {
+        "ok": false,
+        "score": 0.21380853284275214,
+        "n_turns": null,
+        "error": null,
+        "seconds": 24.0
+      },
+      "sharded": {
+        "ok": null,
+        "score": 0.002024741817152332,
+        "n_turns": 5,
+        "error": null,
+        "seconds": 32.1
+      }
+    },
+    {
+      "task_id": "wmt-news-7-de-en",
+      "n_shards": 4,
+      "full": {
+        "ok": false,
+        "score": 0.3779773044659773,
+        "n_turns": null,
+        "error": null,
+        "seconds": 16.3
+      },
+      "concat": {
+        "ok": false,
+        "score": 0.001003378541955498,
+        "n_turns": null,
+        "error": null,
+        "seconds": 4.1
+      },
+      "sharded": {
+        "ok": null,
+        "score": 0.00047312956445917637,
+        "n_turns": 4,
+        "error": null,
+        "seconds": 25.0
+      }
+    },
+    {
+      "task_id": "wmt-news-8-de-en",
+      "n_shards": 5,
+      "full": {
+        "ok": false,
+        "score": 0.3258268846354501,
+        "n_turns": null,
+        "error": null,
+        "seconds": 27.9
+      },
+      "concat": {
+        "ok": false,
+        "score": 0.25230068181487086,
+        "n_turns": null,
+        "error": null,
+        "seconds": 24.4
+      },
+      "sharded": {
+        "ok": null,
+        "score": 0.0024948949000497293,
+        "n_turns": 5,
+        "error": null,
+        "seconds": 30.4
+      }
+    },
+    {
+      "task_id": "wmt-news-9-de-en",
+      "n_shards": 5,
+      "full": {
+        "ok": false,
+        "score": 0.30180678130116645,
+        "n_turns": null,
+        "error": null,
+        "seconds": 22.5
+      },
+      "concat": {
+        "ok": false,
+        "score": 0.28989101619796176,
+        "n_turns": null,
+        "error": null,
+        "seconds": 24.2
+      },
+      "sharded": {
+        "ok": null,
+        "score": 0.002101591291267905,
+        "n_turns": 5,
+        "error": null,
+        "seconds": 29.3
+      }
+    }
+  ],
+  "full_avg_bleu": 0.2521,
+  "full_n_valid": 10,
+  "full_n_errors": 0,
+  "concat_avg_bleu": 0.1488,
+  "concat_n_valid": 10,
+  "concat_n_errors": 0,
+  "sharded_avg_bleu": 0.0046,
+  "sharded_n_valid": 10,
+  "sharded_n_errors": 0,
+  "sharded_avg_turns": 4.9
+}
