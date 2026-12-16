@@ -1,0 +1,50 @@
+[repro] temperature=0.0
+[repro] 使用 10 条 translation 样本, 模型=local-qwen2.5-0.5b
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:52,  2.57it/s]Loading weights:  59%|█████▉    | 171/290 [00:00<00:00, 453.72it/s]Loading weights:  92%|█████████▏| 268/290 [00:00<00:00, 498.74it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 424.09it/s]
+[1/10] wmt-news-0-de-en full: score=0.21950361778117092 err=False (24.6s)
+[1/10] wmt-news-0-de-en concat: score=0.1890405954475977 err=False (24.7s)
+[1/10] wmt-news-0-de-en sharded: score=0.004208640679870295 err=False (26.4s)
+[2/10] wmt-news-1-de-en full: score=0.21848693775038863 err=False (24.1s)
+[2/10] wmt-news-1-de-en concat: score=0.08844346351520999 err=False (23.6s)
+[2/10] wmt-news-1-de-en sharded: score=0.005644975644733758 err=False (35.5s)
+[3/10] wmt-news-2-de-en full: score=0.09713851499752453 err=False (22.6s)
+[3/10] wmt-news-2-de-en concat: score=0.08330954968819354 err=False (30.7s)
+[3/10] wmt-news-2-de-en sharded: score=8.905313320591307e-05 err=False (48.3s)
+[4/10] wmt-news-3-de-en full: score=0.2360227660495691 err=False (27.3s)
+[4/10] wmt-news-3-de-en concat: score=0.1497227023667035 err=False (24.6s)
+[4/10] wmt-news-3-de-en sharded: score=0.020803236077405144 err=False (39.6s)
+[5/10] wmt-news-4-de-en full: score=0.23766788744816647 err=False (26.0s)
+[5/10] wmt-news-4-de-en concat: score=0.2203172967459925 err=False (23.5s)
+[5/10] wmt-news-4-de-en sharded: score=0.0002967933076024548 err=False (29.6s)
+[6/10] wmt-news-5-de-en full: score=0.3400530443407935 err=False (23.4s)
+[6/10] wmt-news-5-de-en concat: score=6.0719271096895325e-05 err=False (4.3s)
+[6/10] wmt-news-5-de-en sharded: score=0.008117427632448264 err=False (34.1s)
+[7/10] wmt-news-6-de-en full: score=0.16603319649410966 err=False (24.2s)
+[7/10] wmt-news-6-de-en concat: score=0.21380853284275214 err=False (24.0s)
+[7/10] wmt-news-6-de-en sharded: score=0.002024741817152332 err=False (32.1s)
+[8/10] wmt-news-7-de-en full: score=0.3779773044659773 err=False (16.3s)
+[8/10] wmt-news-7-de-en concat: score=0.001003378541955498 err=False (4.1s)
+[8/10] wmt-news-7-de-en sharded: score=0.00047312956445917637 err=False (25.0s)
+[9/10] wmt-news-8-de-en full: score=0.3258268846354501 err=False (27.9s)
+[9/10] wmt-news-8-de-en concat: score=0.25230068181487086 err=False (24.4s)
+[9/10] wmt-news-8-de-en sharded: score=0.0024948949000497293 err=False (30.4s)
+[10/10] wmt-news-9-de-en full: score=0.30180678130116645 err=False (22.5s)
+[10/10] wmt-news-9-de-en concat: score=0.28989101619796176 err=False (24.2s)
+[10/10] wmt-news-9-de-en sharded: score=0.002101591291267905 err=False (29.3s)
+
+===== 汇总 =====
+model: local-qwen2.5-0.5b
+temperature: 0.0
+n_samples: 10
+full_avg_bleu: 0.2521
+full_n_valid: 10
+full_n_errors: 0
+concat_avg_bleu: 0.1488
+concat_n_valid: 10
+concat_n_errors: 0
+sharded_avg_bleu: 0.0046
+sharded_n_valid: 10
+sharded_n_errors: 0
+sharded_avg_turns: 4.9
+
+[repro] 结果已写入 results_translation.json
